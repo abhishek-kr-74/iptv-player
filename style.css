@@ -1,0 +1,141 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #111;
+            color: white;
+            font-family: Arial, sans-serif;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        header {
+            padding: 10px;
+            background: #181818;
+            border-bottom: 1px solid #333;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .top-controls {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+            margin-bottom: 10px;
+        }
+
+        button {
+            padding: 8px 14px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            background: #222;
+            color: white;
+        }
+
+        button:hover {
+            background: #444;
+        }
+
+        #searchBox {
+            width: 100%;
+            padding: 10px;
+            border-radius: 8px;
+            border: none;
+            outline: none;
+        }
+
+        .container {
+            display: flex;
+            height: calc(100vh - 120px);
+        }
+
+        .channel-list {
+            width: 30%;
+            overflow-y: auto;
+            background: #181818;
+            padding: 10px;
+        }
+
+        .channel {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 8px;
+            margin-bottom: 6px;
+            background: #222;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .channel:hover {
+            background: #333;
+        }
+
+        .logo {
+            width: 40px;
+            height: 40px;
+            object-fit: contain;
+            background: white;
+            border-radius: 5px;
+        }
+
+        .channel-name {
+            flex: 1;
+            font-size: 14px;
+        }
+
+        .favorite {
+            font-size: 20px;
+            cursor: pointer;
+        }
+
+        .player {
+            width: 70%;
+            padding: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: black;
+        }
+
+        .video-js {
+            width: 100%;
+            height: 100%;
+        }
+
+        #loading {
+            text-align: center;
+            padding: 10px;
+        }
+
+        #count {
+            text-align: center;
+            padding: 8px;
+            font-size: 14px;
+            color: #bbb;
+        }
+
+        @media(max-width:768px) {
+
+            .container {
+                flex-direction: column;
+            }
+
+            .channel-list {
+                width: 100%;
+                height: 45%;
+            }
+
+            .player {
+                width: 100%;
+                height: 55%;
+            }
+        }
